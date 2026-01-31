@@ -1,0 +1,139 @@
+{
+  "design_system": {
+    "style": {
+      "theme": "Light Mode",
+      "primary_color": "#F1E4D4", 
+      "secondary_color": "#D1A27A", 
+      "accent_color": "#B37D4E",
+      "background_color": "#F8F2E3", 
+      "font_family": "Poppins, sans-serif",
+      "font_size": "14px",
+      "text_color": "#4F4A4A",
+      "header_font_size": "18px",
+      "button_font_size": "14px",
+      "text_weight": "400",
+      "button_radius": "12px",
+      "shadow_effect": "box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1)"
+    },
+    "layout": {
+      "type": "flexbox",
+      "direction": "column",
+      "spacing": "16px",
+      "header_height": "80px",
+      "footer_height": "60px",
+      "max_width": "360px",
+      "padding": "16px"
+    },
+    "components": {
+      "navigation_bar": {
+        "height": "80px",
+        "background_color": "#F1E4D4",
+        "items": [
+          {
+            "name": "Home",
+            "icon": "home",
+            "text_color": "#4F4A4A"
+          },
+          {
+            "name": "Menu",
+            "icon": "menu",
+            "text_color": "#4F4A4A"
+          },
+          {
+            "name": "Cart",
+            "icon": "shopping_cart",
+            "text_color": "#4F4A4A"
+          },
+          {
+            "name": "Profile",
+            "icon": "account_circle",
+            "text_color": "#4F4A4A"
+          }
+        ]
+      },
+      "buttons": {
+        "primary": {
+          "background_color": "#B37D4E",
+          "text_color": "#FFFFFF",
+          "padding": "12px 20px",
+          "border_radius": "12px",
+          "font_size": "14px",
+          "hover": {
+            "background_color": "#9F6C3D",
+            "transition": "0.3s"
+          }
+        },
+        "secondary": {
+          "background_color": "#D1A27A",
+          "text_color": "#4F4A4A",
+          "padding": "12px 20px",
+          "border_radius": "12px",
+          "font_size": "14px",
+          "hover": {
+            "background_color": "#C58F66",
+            "transition": "0.3s"
+          }
+        }
+      },
+      "input_fields": {
+        "background_color": "#FFFFFF",
+        "text_color": "#4F4A4A",
+        "border_color": "#D1A27A",
+        "padding": "14px",
+        "border_radius": "12px",
+        "placeholder_color": "#A6A6A6",
+        "focus_border_color": "#B37D4E"
+      },
+      "cards": {
+        "background_color": "#FFFFFF",
+        "border_radius": "16px",
+        "padding": "12px",
+        "shadow": "0 4px 6px rgba(0, 0, 0, 0.1)",
+        "text_color": "#4F4A4A",
+        "title_font_size": "16px",
+        "content_font_size": "14px",
+        "content_weight": "400"
+      },
+      "lists": {
+        "background_color": "#FFFFFF",
+        "text_color": "#4F4A4A",
+        "padding": "12px",
+        "border_radius": "12px",
+        "list_item_spacing": "12px"
+      },
+      "footer": {
+        "background_color": "#F1E4D4",
+        "text_color": "#4F4A4A",
+        "font_size": "14px",
+        "padding": "16px",
+        "border_radius": "12px"
+      }
+    },
+    "interactivity": {
+      "hover_effects": {
+        "buttons": {
+          "transition": "background-color 0.3s ease"
+        },
+        "cards": {
+          "transition": "transform 0.3s ease",
+          "transform": "scale(1.05)"
+        }
+      },
+      "click_effects": {
+        "buttons": {
+          "background_color": "#9F6C3D",
+          "transition": "0.3s"
+        },
+        "cards": {
+          "transform": "scale(1.1)",
+          "transition": "0.3s"
+        }
+      }
+    },
+    "spacing": {
+      "small": "8px",
+      "medium": "16px",
+      "large": "32px"
+    }
+  }
+}
